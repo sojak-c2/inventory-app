@@ -26,7 +26,7 @@ psql -d inventory_app_database -f database/schema.sql
 If your PostgreSQL username or password differs from the values configured in `database/db.js`, update that file to match your local PostgreSQL setup.
 
 #### Note for windows users:
-On windows it may be easiest to just use Postgres' GUI app pgAdmin to initialize the database in the proper state. In pgAdmin you can initialize the 'inventory_app_database' db under 'postgres' user. Then run the create table sql from database/schema.sql as a script in pgAdmin under the newly created db. 
+On windows it may be easiest to just use Postgres' GUI app pgAdmin to initialize the database in the proper state. In pgAdmin you can initialize the `inventory_app_database` db under `postgres` user. Then run the create table sql from `database/schema.sql` as a script in pgAdmin under the newly created db. 
 
 ### 2. Install dependencies
 
