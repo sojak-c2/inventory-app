@@ -71,3 +71,6 @@ The Express API runs at `http://localhost:5005`.
 4. Use **View My Items** to create, edit, and delete items.
 5. Use **View All Items** to view the inventory.
 
+## Important Note
+
+As this is just a test application, the environment variables, passwords and secrets for the backend auth and database are hardcoded. This is incredibly bad practice for actual production code.
