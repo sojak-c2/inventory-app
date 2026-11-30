@@ -1,20 +1,73 @@
-# INVENTORY APP 
-#### Author: jsj
+# Inventory Manager
 
-## Steps to run:
-1. Download the repo
-2. change the name of .env.example to .env
-3. Run 'npm run prod' in the top level Inventory-Manager-App directory. This will initialize the database, start the backend server, and start the frontend react app.
-5. Open up the app in a browser at http://localhost:3000
+A full-stack inventory application built with React, Express, and PostgreSQL. Users can register, log in, and manage their own items.
 
+## Requirements
 
-in top level directory 'npm install express cors pg'
+- Node.js and npm
+- PostgreSQL
 
+## Setup
 
-psql -U postgres -W  -d postgres -h localhost -c "CREATE DATABASE inventory_app_database;"
+### 1. Create the database and tables
 
-psql "postgres://postgres:password@localhost:5432/inventory_app_database" -f  ./d
-atabase/schema.sql
+From the project root, create a PostgreSQL database:
 
+```bash
+createdb inventory_app_database
+```
 
-in top level directory 'npm run dev'
+Then create the application tables:
+
+```bash
+psql -d inventory_app_database -f database/schema.sql
+```
+
+If your PostgreSQL username or password differs from the values configured in `database/db.js`, update that file to match your local PostgreSQL setup.
+
+### 2. Install dependencies
+
+In one terminal, install the backend dependencies:
+
+```bash
+cd backend
+npm install
+```
+
+In a second terminal, install the frontend dependencies:
+
+```bash
+cd frontend
+npm install
+```
+
+### 3. Start the application
+
+In the backend terminal:
+
+```bash
+cd backend
+npm run dev
+```
+
+In the frontend terminal:
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open the frontend URL printed by Vite:
+
+[http://localhost:5173](http://localhost:5173)
+
+The Express API runs at `http://localhost:5005`.
+
+## Try the app
+
+1. Open the frontend in your browser.
+2. Select **Register** and create an account.
+3. Log in if you aren’t already signed in.
+4. Use **View My Items** to create, edit, and delete items.
+5. Use **View All Items** to view the inventory.
+

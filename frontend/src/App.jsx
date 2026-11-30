@@ -54,20 +54,20 @@ function App() {
 
       <h1 className='app-title text-center mt-5'>INVENTORY MANAGER</h1>
 
-    
+
       <BrowserRouter>
-        <NavigationBar 
+        <NavigationBar
           currentUser={currentUser}
           onAuthSuccess={(user) => setCurrentUser(user)}
           onLogout={handleLogout}
         />
         <Routes>
-          <Route path="/" element={<AllItemsPage currentUser={currentUser}/>} />
+          <Route path="/" element={<AllItemsPage currentUser={currentUser} />} />
           <Route path='/my-items' element={<MyItemsPage currentUserId={currentUser?.user_id} authChecked={authChecked} />} />
         </Routes>
       </BrowserRouter>
 
-      
+
     </>
   )
 };
